@@ -67,7 +67,7 @@ public class MainActivity extends AppCompatActivity {
                 if (number1.getText().toString().matches("") || number2.getText().toString().matches("")) {
                     results.setText("Zəhmət olmasa rəqəm yazın!");}
                     else if (number2.getText().toString().matches("0")){
-                        results.setText("0-a bölə bilməzsənş");
+                        results.setText("0-a bölə bilməzsən");
                 } else {
                     int numberOne = Integer.parseInt(number1.getText().toString());
                     int numberTwo = Integer.parseInt(number2.getText().toString());
